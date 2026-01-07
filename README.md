@@ -1,12 +1,10 @@
 # Hi 👋, I'm Sayan Mondal
 
-### Front End developer, Data Engineer.
+### Front End developer, DevOps Engineer.
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=Sayanwebdev&label=Profile views&color=0e75b6&style=flat" alt="Sayanwebdev" /> </p>
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=Sayanwebdev" alt="Sayanwebdev" /></a> </p>
-
-- 🔭 I'm currently working on **Prepaid Hybrid Energy Meter**
+- 🔭 I'm currently working on **Predictive Energy Management System**
 
 - 🌱 I'm currently learning **DevOps, Cloud Computing.**
 
