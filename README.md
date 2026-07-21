@@ -14,11 +14,11 @@
 
 - ⚡ Fun fact **I think i am funny..**
 
-- 👨‍💻 All of my projects are available at **[https://portfolio.sayan.qzz.io](https://portfolio.sayan.qzz.io)**
+- 👨‍💻 All of my projects are available at **[https://portfolio.sayan.qzz.io](https://smops.in)**
 
-- 📝 I regularly write articles on **[https://portfolio.sayan.qzz.io/blog.html](https://portfolio.sayan.qzz.io/blog.html)**
+- 📝 I regularly write articles on **[https://portfolio.sayan.qzz.io/blog.html](smops.in)**
 
-- 📄 Know about my experiences **[https://portfolio.sayan.qzz.io/Sayan's_resume.pdf](https://portfolio.sayan.qzz.io/Sayan's_resume.pdf)**
+- 📄 Know about my experiences **[https://portfolio.sayan.qzz.io/Sayan's_resume.pdf](https://smops.in/Sayan's_resume.pdf)**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
